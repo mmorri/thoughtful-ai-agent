@@ -110,4 +110,5 @@ This implementation was completed within the 30-minute time constraint of the te
 - Add support for rich text responses
 
 ## License
-MIT
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
